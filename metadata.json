@@ -1,0 +1,6 @@
+{
+  "name": "GeoHadir — Sistem Absensi Karyawan Geolocation",
+  "description": "Aplikasi web manajemen kehadiran dan absensi karyawan berbasis GPS Geolocation dengan validasi Haversine, RBAC Karyawan & HRD, peta interaktif, pengajuan cuti/koreksi, dan analitik perusahaan.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
